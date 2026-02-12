@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Tengo algo que decirte 💕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Pantalla 1: Inicio -->
+    <div id="screen-inicio" class="screen active">
+        <div class="content-box">
+            <h1 class="title-inicio">💕 Tengo algo que decirte 💕</h1>
+            <p class="subtitle">Toca para continuar</p>
+            <button class="btn-start" onclick="showQuestion()">✨ Abrir ✨</button>
+        </div>
+    </div>
+
+    <!-- Pantalla 2: Pregunta Principal -->
+    <div id="screen-question" class="screen">
+        <div class="card">
+            <div class="image-container">
+                <img id="question-image" src="./1.gif" alt="Gatito lindo">
+            </div>
+            <h2 class="question-title">¿Quieres ser mi San Valentín? 💕</h2>
+            <p class="question-subtitle">Prometo hacerte muy feliz ❤️</p>
+            <div class="buttons-container">
+                <button class="btn btn-yes" onclick="handleYes()">Sí 😊</button>
+                <button class="btn btn-no" id="btn-no" onclick="handleNo()">No 😢</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla 3: Confirmación 1 -->
+    <div id="screen-confirm1" class="screen">
+        <div class="card">
+            <div class="image-container">
+                <img id="confirm1-image" src="./2.gif" alt="Gatito triste">
+            </div>
+            <h2 class="question-title">¿Estás segura? 🥺</h2>
+            <p class="question-subtitle">No seas así... 💔</p>
+            <div class="buttons-container">
+                <button class="btn btn-yes" onclick="handleYes()">Sí 😊</button>
+                <button class="btn btn-no" onclick="handleNo2()">No 😢</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla 4: Confirmación 2 -->
+    <div id="screen-confirm2" class="screen">
+        <div class="card">
+            <div class="image-container">
+                <img id="confirm2-image" src="./3.gif" alt="Gatito muy triste">
+            </div>
+            <h2 class="question-title">¿De verdad? 😭</h2>
+            <p class="question-subtitle">Piénsalo mejor...</p>
+            <div class="buttons-container">
+                <button class="btn btn-yes" onclick="handleYes()">Sí 😊</button>
+                <button class="btn btn-no" onclick="handleNo3()">No 😢</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla 5: Confirmación 3 -->
+    <div id="screen-confirm3" class="screen">
+        <div class="card">
+            <div class="image-container">
+                <img id="confirm3-image" src="./4.gif" alt="Gatito llorando">
+            </div>
+            <h2 class="question-title">¡No me dejes opción! 😿</h2>
+            <p class="question-subtitle">Una última oportunidad...</p>
+            <div class="buttons-container">
+                <button class="btn btn-yes" onclick="handleYes()">Sí 😊</button>
+                <button class="btn btn-no" onclick="startEscapeMode()">No 😢</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla 6: Modo Escape -->
+    <div id="screen-escape" class="screen">
+        <div class="card">
+            <div class="image-container">
+                <img id="escape-image" src="./4.gif" alt="Gatito determinado">
+            </div>
+            <h2 class="question-title">¡Última oportunidad! 💖</h2>
+            <p class="question-subtitle">El botón "No" ya no quiere ayudarte...</p>
+            <button class="btn btn-no-small" id="btn-no-escape">No</button>
+            <div class="buttons-container-escape">
+                <button class="btn btn-yes-big" id="btn-yes-big" onclick="handleYes()">Sí 😊</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla 7: Final Feliz -->
+    <div id="screen-final" class="screen">
+        <div class="fireworks-container" id="fireworks"></div>
+        <div class="card final-card">
+            <h1 class="final-title">¡Sabía que dirías que Sí! 💕</h1>
+            <p class="final-message">
+                Gracias por hacerme la persona más feliz del mundo.
+                Eres mi todo y no puedo esperar para celebrar este San Valentín contigo.
+                Te amo con todo mi corazón ❤️✨
+            </p>
+            <div class="hearts-animation">
+                <span class="heart">💕</span>
+                <span class="heart">💖</span>
+                <span class="heart">💗</span>
+                <span class="heart">💓</span>
+                <span class="heart">💝</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
